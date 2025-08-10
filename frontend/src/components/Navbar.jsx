@@ -21,7 +21,7 @@ function Navbar() {
     <div className="relative font-libre">
 
       {/* DESKTOP NAVBAR */}
-      <div className="hidden sm:flex w-full items-center justify-between px-8 py-5">
+      <div className="hidden sm:flex w-full items-center justify-between px-8 py-10">
         
         {/* Logo */}
         <p className="font-extrabold text-[#670D2F] text-2xl">ClothingCloth</p>

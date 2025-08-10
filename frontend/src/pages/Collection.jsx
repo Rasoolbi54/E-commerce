@@ -4,7 +4,7 @@ import Filters from "../components/Filters";
 import Sort from "../components/Sort";
 import ProductItem from "../components/ProductItem";
 import { IoCloseOutline } from "react-icons/io5";
-import heroImg from "../assets/jwelleryHeroo.jpeg";
+// import heroImg from "../assets/jwelleryHeroo.jpeg";
 
 function Collection() {
   const { products,search , setSearch ,showSearch} = useContext(shopContext);
@@ -92,9 +92,9 @@ useEffect(() => {
   return (
     <div className="mb-16">
       {/* Hero Banner */}
-      <div className="relative w-full h-full sm:h-[300px]  mb-7 sm:mb-10">
+      <div className="w-full h-full sm:h-[300px]  mb-7 sm:mb-10">
         <img
-          src={heroImg}
+          src='https://i.pinimg.com/1200x/23/0c/8e/230c8e6906918589f50700b14bae7ee8.jpg'
           alt="Jewellery Banner"
           className="w-full h-full rounded-md"
         />
